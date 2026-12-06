@@ -251,42 +251,244 @@
 // information.age=55,
 // console.log(information.age)
 
-const information={
-  age:50,
-}
-information["age"]=55,
-console.log(information.age)
-console.log(information["age"])
+// const information={
+//   age:50,
+// }
+// information["age"]=55,
+// console.log(information.age)
+// console.log(information["age"])
 
 
-// Create the object
-const car = {
-  brand: "Toyota",
-  model: "Corolla",
-  year: 2020,
-  color: "Blue"
-};
+// // Create the object
+// const car = {
+//   brand: "Toyota",
+//   model: "Corolla",
+//   year: 2020,
+//   color: "Blue"
+// };
 
-// Print initial object
-console.log("Initial Object:", car);
+// // Print initial object
+// console.log("Initial Object:", car);
 
-// Update two properties
-car.year = 2023;
-car["color"] = "Midnight Black";
+// // Update two properties
+// car.year = 2023;
+// car["color"] = "Midnight Black";
 
-// Print again to show changes
-console.log("Updated Object:", car);
+// // Print again to show changes
+// console.log("Updated Object:", car);
 
 
-const product = {
-  name: "Wireless Mouse",
-  price: 25 // Originally a number
-};
+// const product = {
+//   name: "Wireless Mouse",
+//   price: 25 // Originally a number
+// };
 
-console.log("Before:", product.price, "| Type:", typeof product.price);
+// console.log("Before:", product.price, "| Type:", typeof product.price);
 
-// Change the number into a string
-product.price = "$25.00";
+// // Change the number into a string
+// product.price = "$25.00";
 
-console.log("After:", product.price, "| Type:", typeof product.price);
+// console.log("After:", product.price, "| Type:", typeof product.price);
 
+//////////////////////////////////////////SECTION 7/////////////////////////////
+
+
+// symtex=> const user = {
+//   name: "Alex",
+//   age: 30,
+//   role: "Admin"
+// };
+
+// // Dot notation
+// delete user.age;
+
+// // Bracket notation (useful for dynamic keys stored in variables)
+// const keyToRemove = "role";
+// delete user[keyToRemove];
+
+// console.log(user); // { name: "Alex" }
+
+// const student={
+//   name:"akhilesh sharma",
+//   std:"10 C",
+
+// }
+// delete student.name
+// console.log(student)
+
+// const student={
+//   std:"10 C",
+
+// }
+// delete student.name
+// console.log(student)
+
+// // 1. Create an object with four properties
+// const car = {
+//   brand: "Toyota",
+//   model: "Camry",
+//   year: 2024,
+//   color: "Silver"
+// };
+
+// // 2. Delete two properties
+// delete car.year;
+// delete car.color;
+
+// // // 3. Print the final object
+// // console.log(car);
+
+// const product={
+//   id:101,
+//   name:"akhilesh sharma",
+//   dicount:52
+// };
+// const propTODelete="discount";
+// // Check if the property exists directly on the object
+// if (Object.hasOwn(product, propToDelete)) {
+//   delete product[propToDelete];
+//   console.log(`Deleted "${propToDelete}".`);
+// } else {
+//   console.log(`"${propToDelete}" does not exist.`);
+// }
+
+// console.log(product);
+
+
+// 1. Create an object
+// const book = {
+//   title: "The Hobbit",
+//   author: "J.R.R. Tolkien",
+//   pages: 310
+// };
+
+// // 2. Delete a property
+// delete book.pages;
+
+// // 3. Try to access the deleted property
+// console.log(book.pages);           // Output: undefined
+// console.log("pages" in book);      // Output: false
+
+///////////////////////////////////////////////SECTION 8//////////////////////////////////
+// const properties={
+//   arr:["akhilesh","name",45,["skamd","fdsfe"]]
+// }
+// console.log(properties.arr)
+
+// const properties={
+//   arr:["akhilesh","name",45,["skamd","fdsfe"]],
+
+//   property2:{
+//     name:"akhilesh sharma "
+//   }
+// }
+// console.log(properties)
+
+
+// const product = {
+//   id: "PRD-2026",
+//   name: "Noise-Canceling Headphones",
+//   price: 199.99,
+//   colors: ["Matte Black", "Silver", "Midnight Blue"],
+//   manufacturer: {
+//     name: "AudioTech",
+//     country: "Japan",
+//     warrantyYears: 2
+//   }
+// };
+
+// // Accessing the nested data
+// console.log(product.colors[0]);           // "Matte Black"
+// console.log(product.manufacturer.name);   // "AudioTech"
+
+
+// const product = {
+//   id: "PRD-2026",
+//   name: "Noise-Canceling Headphones",
+//   price: 199.99,
+//   colors: ["Matte Black", "Silver", "Midnight Blue"],
+//   manufacturer: {
+//     name: "AudioTech",
+//     country: "Japan"
+//   },
+
+//   // Method using 'this' to access other properties
+//   getSummary() {
+//     return `${this.name} by ${this.manufacturer.name} costs $${this.price} and comes in ${this.colors.length} colors.`;
+//   }
+// };
+
+// console.log(product.getSummary());
+
+
+// const product = {
+//   id: "PRD-2026",
+//   name: "Noise-Canceling Headphones",
+//   price: 199.99,
+//   colors: ["Matte Black", "Silver", "Midnight Blue"],
+//   manufacturer: {
+//     name: "AudioTech",
+//     country: "Japan"
+//   },
+//   fullDetail(){
+//     `${this.id}`
+    
+//   }
+// }
+// console.log(product.fullDetail());
+
+// /////////////////////////////SECTION 9////////////////////////
+// const profile={
+//   name:"akhilesh sharma",
+//   age:20,
+//   institude:"codinggita",
+
+//   fullDetail(){
+//   return `$ my name is {this.name} and std at ${this.institude}`
+//   }
+// }
+// console.log(profile.fullDetail())
+
+// const person = {
+//   name: "Alex",
+//   greet() {
+//     return `Hello, my name is ${this.name}!`;
+//   }
+// // };
+
+// // console.log(person.greet()); // Output: Hello, my name is Alex!
+
+// // const student = {
+// //   name: "Rohan",
+// //   marks: 88,
+// //   getDetails() {
+// //     return `Name: ${this.name}, Marks: ${this.marks}`;
+// //   }
+// // };
+
+// // console.log(student.getDetails()); // Output: Name: Rohan, Marks: 88
+
+// const student = {
+//   name: "Rohan",
+//   marks: 88,
+//   hasPassed() {
+//     return this.marks >= 40;
+//   }
+// };
+
+// console.log(student.hasPassed()); // Output: true
+
+// const person = {
+//   firstName: "Priya",
+//   lastName: "Patel",
+//   age: 21,
+//   getFullName() {
+//     return `${this.firstName} ${this.lastName}`;
+//   },
+//   isAdult() {
+//     return this.age >= 18;
+//   }
+// };
+
+// console.log(person.getFullName()); // Output: Priya Patel
+// console.log(person.isAdult());     // Output: true
