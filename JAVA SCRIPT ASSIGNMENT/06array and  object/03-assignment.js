@@ -492,3 +492,103 @@
 
 // console.log(person.getFullName()); // Output: Priya Patel
 // console.log(person.isAdult());     // Output: true
+
+///////////////////////////////////////////////SECTION 10/////////////////////////////////////////////////////////
+
+// const person = {
+//   firstName: "Priya",
+//   lastName: "Patel",
+//   age: 21,}
+
+// for(key in person){
+//     console.log(key)
+// }
+
+// const person={
+//     name:"akhilehs",
+//     lastName:"sharma",
+//     age:95,
+
+// }
+// // for(key in person){
+// //     console.log(key)
+// // }
+// count=0
+// // for (key in person){
+// //     if(typeof(person[key])==Number){
+// //     console.log(person[key])
+// //     } console.log()
+// //     // count++
+// // }
+// // // console.log("count ->",count)
+
+
+// for(key in person){
+// if(typeof(person[key])=="number"){
+//     console.log(person[key])
+// }
+// }
+// ///////////////////////////////////////////////////////
+// SECTION 11//////////////////////////////////////////
+// Create a student object that contains an address object with city and pincode.
+
+// const student={
+//     address:"akhilesh",
+//     city:"surat",
+//     pincode:356242
+// }
+// for(key in student){
+//     console.log(key[city])
+// }
+
+
+// const student = {
+//     name: "Akhilesh",
+//     address: {
+//         city: "Surat",
+//         state: "Gujarat",
+//         pincode: 356242
+//     }
+// };
+
+// console.log(student.address.state)
+
+// const student = {
+//     name: "Akhilesh",
+//     address: {
+//         city: "Surat",
+//         state: "Gujarat",
+//         pincode: 356242,
+//         ar:["akhlesh","purva","snehal"]
+//     }
+// };
+
+// console.log(student.address.ar)
+
+// const student = {
+//     name: "Akhilesh",
+//     address: {
+//         city: "Surat",
+//         state: "Gujarat",
+//         pincode: 356242,
+//         ar:["akhlesh","purva","snehal"]
+//     }
+// };
+
+
+const students = [
+    { name: "Akhilesh", marks: 85 },
+    { name: "Krishna", marks: 92 },
+    { name: "Aman", marks: 78 },
+    { name: "Divyanshu", marks: 95 }
+];
+
+let highest = students[0];
+
+for (let i = 0; i < students.length; i++) {
+    if (students[i].marks > highest.marks) {
+        highest = students[i];
+    }
+}
+
+console.log(highest);
